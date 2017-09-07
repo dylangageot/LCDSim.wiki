@@ -12,5 +12,5 @@ Take the '!' character. On this [online character generator](https://omerk.githu
 
 ![example](https://image.noelshack.com/fichiers/2017/36/4/1504802994-howto.png)
 
-The generator will give us a code of a array in C. Just look at the binary data wrote in the array and convert it in hexadecimal to insert this drawing of the character in cgrom.bin.
+The generator will give us a code of an array in C. Just look at the binary data wrote in the array and convert it in hexadecimal to insert this drawing of the character in cgrom.bin.
 
