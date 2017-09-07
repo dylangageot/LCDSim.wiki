@@ -1,6 +1,6 @@
 ## How the CGROM get the drawing of a character ?
 
-To load all the character into the CGROM, LCDSim read a file called cgrom.bin. This file contains the representation of a bunch of ASCII code (0x20 ' ' to 0x7D '}' in the original cgrom.bin). Let's see with and hexadecimal editor how this file is organized : 
+To load all the character into the CGROM, LCDSim read a file called cgrom.bin. This file contains the representation of a bunch of ASCII code (0x20 ' ' to 0x7D '}' in the original cgrom.bin). Let's see with an hexadecimal editor how this file is organized : 
 
 ![hexaview](https://image.noelshack.com/fichiers/2017/36/4/1504802238-exa.png)
 
